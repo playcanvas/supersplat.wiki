@@ -30,10 +30,19 @@ There are three ways that you can load a .ply file:
 
 To save the currently loaded scene, select the `Scene` > `Save` or `Save As` menu items. This will save a `.ply` file to your file system.
 
-SuperSplat can also export to two additional formats via the `Scene` > `Export` sub-menu:
+SuperSplat can also export to three additional formats via the `Scene` > `Export` sub-menu:
 
-* **Compressed Ply**: A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format.
-* **Splat File**: Another compressed format, although not as efficient as the compressed ply format.
+### Compressed Ply (.compressed.ply)
+
+A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format.
+
+### Splat File (.splat)
+
+Another compressed format, although not as efficient as the compressed ply format.
+
+### HTML Viewer (.html)
+
+This is the compressed PLY format wrapped in a single-page HTML viewer app. On export, the viewer app will use the currently set background color and field of view of SuperSplat's camera. It will also use the first Camera Pose (set in the Poses panel) as the initial viewpoint for the viewer. Once exported, you can host the HTML Viewer file somewhere to make it accessible. We recommend GitHub Pages as an easy option (on GitHub, create a new repo, and the HTML file and then set GitHub Pages to publish from the main branch).
 
 ## Controlling the Camera
 
