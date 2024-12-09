@@ -86,6 +86,8 @@ You can control the pixel size of the center dots in the VIEW OPTIONS panel.
 Cropping splats or deleting unwanted Gaussians is a key function of SuperSplat. To help with this, there are 3 selection tools available:
 
 * **Picker Select**: Click to select, or click + drag to rect select.
+* **Lasso Select**: Click and drag to draw an arbitrary shape. Splats within the shape's outline will be selected.
+* **Polygon Select**: Similar to Lasso Select. Click to create points that create the edges of an arbitrary shape. Double click to close the shape.  Splats within the shape's outline will be selected.
 * **Brush Select**: Click and drag a selection circle. Change the brush size with the `[` and `]` keys.
 * **Sphere Select**: Activate a sphere volume to add or remove splats from the current selection. Double click on any splat to reposition the sphere volume.
 
