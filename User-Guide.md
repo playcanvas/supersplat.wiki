@@ -34,7 +34,7 @@ SuperSplat can also export to three additional formats via the `Scene` > `Export
 
 ### Compressed Ply (.compressed.ply)
 
-A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format.
+A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format. It can be loaded by [PlayCanvas](https://playcanvas.com) and BabylonJS.
 
 ### Splat File (.splat)
 
