@@ -48,7 +48,7 @@ This is the compressed PLY format wrapped in a single-page HTML viewer app. On e
 
 Once exported, you can host the HTML Viewer file somewhere to make it accessible. One easy option is to use GitHub Pages.
 
-1. Create a new repository on GitHub.
+1. Create a new repository on [GitHub](https://github.com).
 2. Add the exported HTML file.
 3. Visit your repository's Settings page. Select `Pages` on the left. Ensure `Source` is set to `Deploy from a branch` and set `Branch` to `main` and hit `Save`.
 5. It will take a few moments for your viewer to be published. The URL will be in the form:
