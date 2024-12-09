@@ -42,7 +42,7 @@ Another compressed format, although not as efficient as the compressed ply forma
 
 ### HTML Viewer (.html)
 
-This is the compressed PLY format wrapped in a single-page HTML viewer app. On export, the viewer app will use the currently set background color and field of view of SuperSplat's camera. It will also use the first Camera Pose (set in the Poses panel) as the initial viewpoint for the viewer. Once exported, you can host the HTML Viewer file somewhere to make it accessible. We recommend GitHub Pages as an easy option (on GitHub, create a new repo, and the HTML file and then set GitHub Pages to publish from the main branch).
+This is the compressed PLY format wrapped in a single-page HTML viewer app. On export, the viewer app will use the currently set background color and field of view of SuperSplat's camera. It will also use the first Camera Pose (set in the Poses panel) as the initial viewpoint for the viewer. Once exported, you can host the HTML Viewer file somewhere to make it accessible. We recommend GitHub Pages as an easy option (on GitHub, create a new repo, add the HTML file and then set GitHub Pages to publish from the main branch).
 
 ## Controlling the Camera
 
