@@ -44,6 +44,10 @@ Another compressed format, although not as efficient as the compressed ply forma
 
 This is the compressed PLY format wrapped in a single-page HTML viewer app. On export, the viewer app will use the currently set background color and field of view of SuperSplat's camera. It will also use the first Camera Pose (set in the Poses panel) as the initial viewpoint for the viewer. Note that the viewer has built-in support for VR - if you view the page on a WebXR-capable device (such as Meta Quest or Apple Vision Pro), you will see a headset button to the bottom right.
 
+#### Customizing the HTML Viewer
+
+The HTML Viewer is built on [PlayCanvas Web Components](https://github.com/playcanvas/web-components). You can edit the default HTML of the viewer to customize it to you liking.
+
 #### Web Hosting for the HTML Viewer
 
 Once exported, you can host the HTML Viewer file somewhere to make it accessible. One easy option is to use GitHub Pages.
