@@ -1,5 +1,3 @@
-# SuperSplat User Guide
-
 Welcome to the SuperSplat User Guide.
 
 SuperSplat is an open source, browser-based 3D Gaussian Splat Editor. You can use it to view, inspect, transform, combine, crop, clean up and optimize 3D Gaussian Splats.
