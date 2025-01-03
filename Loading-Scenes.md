@@ -1,4 +1,4 @@
-SuperSplat supports loading gaussian splat scenes in .ply, .compressed.ply and .splat format.
+SuperSplat supports loading gaussian splat scenes in `.ply`, `.compressed.ply` and `.splat` format.
 
 Note that only .ply files containing 3D Gaussian Splat data can be loaded. If you attempt to load any other type of data from a .ply file, it will fail.
 
