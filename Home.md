@@ -10,17 +10,16 @@ You can access SuperSplat anytime by navigating to https://playcanvas.com/supers
 
 You can also install SuperSplat as a PWA (Progressive Web App). This will make SuperSplat appear and behave more like a native application. An app icon for SuperSplat will be generated on your desktop or home screen. Furthermore, .ply files will be associated with the SuperSplat PWA, enabling you to launch SuperSplat more quickly.
 
-## Further reading
+## Table of Contents
 
-[Loading Scenes](Loading-Scenes)
+Below you can get more information on the various features of SuperSplat.
 
-[Saving and Exporting Scenes](Saving-and-Exporting-Scenes)
-
-[Camera Controls](Camera-Controls)
-
-[Animation Preview](Animation-Preview)
-
-[Local Development](Local-Development)
+- [Loading Scenes](Loading-Scenes)
+- [Saving and Exporting Scenes](Saving-and-Exporting-Scenes)
+- [Camera Controls](Camera-Controls)
+- [Inspecting Splat Data](Inspecting-Splat-Data)
+- [Animation Preview](Animation-Preview)
+- [Local Development](Local-Development)
 
 ## Visualizing Splats
 
