@@ -10,6 +10,8 @@ You can also download the source code and develop locally. See [Local Developmen
 
 ## Controlling the Camera
 
+[Loading Scenes](Loading-Scenes)
+[Saving Scenes](Saving-Scenes)
 [Camera Controls](Camera-Controls)
 
 ## Visualizing Splats
