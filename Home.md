@@ -15,6 +15,7 @@ You can also download the source code and develop locally. See [Local Developmen
 [Loading Scenes](Loading-Scenes)
 [Saving Scenes](Saving-Scenes)
 [Camera Controls](Camera-Controls)
+[Animation Preview](Animation-Preview)
 
 ## Visualizing Splats
 
