@@ -21,17 +21,6 @@ Below you can get more information on the various features of SuperSplat.
 - [Animation Preview](Animation-Preview)
 - [Local Development](Local-Development)
 
-## Visualizing Splats
-
-Splats can be rendered in two 'modes':
-
-* **Centers Mode**: A blue dot is rendered at the center of each Gaussian.
-* **Rings Mode**: A ring is rendered at the outer boundary of each Gaussian.
-
-You can disable rendering of the centers or rings (depending on the active mode) by pressing Space. This allows you to view the scene as it would normally appear.
-
-You can control the pixel size of the center dots in the VIEW OPTIONS panel.
-
 ## Selecting and Deleting Splats
 
 Cropping splats or deleting unwanted Gaussians is a key function of SuperSplat. To help with this, there are 3 selection tools available:
