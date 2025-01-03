@@ -6,6 +6,8 @@ SuperSplat is an open source, browser-based 3D Gaussian Splat Editor. You can us
 
 You can access SuperSplat anytime by navigating to https://playcanvas.com/supersplat/editor.
 
+You can also install SuperSplat as a PWA (Progressive Web App). This will make SuperSplat appear and behave more like a native application. An app icon for SuperSplat will be generated on your desktop or home screen. Furthermore, .ply files will be associated with the SuperSplat PWA, enabling you to launch SuperSplat more quickly.
+
 You can also download the source code and develop locally. See [Local Development](Local_Development) for more information.
 
 ## Controlling the Camera
