@@ -16,6 +16,7 @@ Below you can get more information on the various features of SuperSplat.
 
 - [Loading Scenes](Loading-Scenes)
 - [Saving and Exporting Scenes](Saving-and-Exporting-Scenes)
+- [View Settings](View-Settings)
 - [Camera Controls](Camera-Controls)
 - [Inspecting Splat Data](Inspecting-Splat-Data)
 - [Animation Preview](Animation-Preview)
