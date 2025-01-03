@@ -14,7 +14,7 @@ You can also install SuperSplat as a PWA (Progressive Web App). This will make S
 
 [Loading Scenes](Loading-Scenes)
 
-[Saving Scenes](Saving-Scenes)
+[Saving and Exporting Scenes](Saving-and-Exporting-Scenes)
 
 [Camera Controls](Camera-Controls)
 
