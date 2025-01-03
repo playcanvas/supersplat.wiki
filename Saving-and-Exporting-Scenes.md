@@ -2,15 +2,15 @@ To save the currently loaded scene, select the `Scene` > `Save` or `Save As` men
 
 SuperSplat can also export to three additional formats via the `Scene` > `Export` sub-menu:
 
-### Compressed Ply (.compressed.ply)
+### Compressed Ply (`.compressed.ply`)
 
 A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format. It can be loaded by [PlayCanvas](https://playcanvas.com) and BabylonJS.
 
-### Splat File (.splat)
+### Splat File (`.splat`)
 
 Another compressed format, although not as efficient as the compressed ply format.
 
-### HTML Viewer (.html)
+### HTML Viewer (`.html`)
 
 The HTML Viewer is a quick and easy way to publish your splats and share them with others.
 
