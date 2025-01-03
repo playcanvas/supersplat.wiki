@@ -1,5 +1,3 @@
-## Animation Preview
-
 Support for viewing animations in SuperSplat was added in [#364](https://github.com/playcanvas/supersplat/pull/364).
 
 In order to view a set of PLY files as an animation:
