@@ -10,7 +10,7 @@ You can also download the source code and develop locally. See (Local Developmen
 
 ## Controlling the Camera
 
-[Camera-Controls]
+[Camera Controls](Camera-Controls)
 
 ## Visualizing Splats
 
