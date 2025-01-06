@@ -14,7 +14,7 @@ Another compressed format, although not as efficient as the compressed ply forma
 
 The HTML Viewer is a quick and easy way to publish your splats and share them with others. It runs in any web browser with easy to use camera controls. It even supports AR and VR visualization for devices that support WebXR.
 
-### Viewer Export Options
+#### Viewer Export Options
 
 The viewer export can be configured via a number of options:
 
