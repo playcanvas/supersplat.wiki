@@ -34,7 +34,7 @@ On the other hand, the ZIP Package is smaller, loads faster and is guaranteed to
 
 Beyond the `Export Type`, you can also configure:
 
-* `SH Bands` - The number of Spherical Harmonic Bands that are exported. Think carefully about your choice here since Spherical Harmonics can drastically increase the size of your exported splat data.
+* `SH Bands` - The number of Spherical Harmonic Bands that are exported. Think carefully about your choice here since Spherical Harmonics can drastically increase the size of your exported splat data (but can also improve rendering quality of your splat).
 * `Start Position` - The initial camera pose when the viewer starts.
 * `Background` - The background color used by the viewer.
 * `Field of View` - The field of view used by the viewer camera.
