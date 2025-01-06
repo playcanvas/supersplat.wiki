@@ -1,6 +1,8 @@
-# SuperSplat User Guide
+<img width="1840" alt="ss-banner" src="https://github.com/user-attachments/assets/b86b83cf-55f8-41dc-900e-41259796e1b6" />
 
-Welcome to the SuperSplat User Guide.
+Welcome to the SuperSplat User Guide!
+
+# SuperSplat User Guide
 
 ## Introduction
 
@@ -22,3 +24,4 @@ Below you can get more information on the various features of SuperSplat.
 - [Inspecting Splat Data](Inspecting-Splat-Data)
 - [Animation Preview](Animation-Preview)
 - [Local Development](Local-Development)
+
