@@ -12,9 +12,32 @@ Another compressed format, although not as efficient as the compressed ply forma
 
 ### HTML Viewer (`.html`)
 
-The HTML Viewer is a quick and easy way to publish your splats and share them with others.
+The HTML Viewer is a quick and easy way to publish your splats and share them with others. It runs in any web browser with easy to use camera controls. It even supports AR and VR visualization for devices that support WebXR.
 
-It is essentially the compressed PLY format wrapped in a single-page HTML viewer app. On export, the viewer app will use the currently set background color and field of view of SuperSplat's camera. It will also use the first Camera Pose (set in the Poses panel) as the initial viewpoint for the viewer. Note that the viewer has built-in support for VR - if you view the page on a WebXR-capable device (such as Meta Quest or Apple Vision Pro), you will see a headset button to the bottom right.
+### Viewer Export Options
+
+The viewer export can be configured via a number of options:
+
+![image](https://github.com/user-attachments/assets/879a5bb1-d940-4de9-b321-ea891b70d69e)
+
+`Export Type` controls the format of the exported viewer:
+
+1. **HTML** - A single-page `.html` file where the splat is Base64 encoded and embedded directly into the file.
+2. **ZIP Package** - A zip file containing the viewer `.html` file and a separate `.compressed.ply` containing the splat.
+
+The single-page `.html` option is very convenient because everything is packed into a single file. You can double-click on the file and it will run successfully in your browser using the `file://` protocol. However, it has some disadvantages:
+
+* The base64 encoding of the splat data means it will be roughly 30% larger than the ZIP Package format.
+* The various web browsers impose different limits on the maximum size of the Base64 encoded data. Below 32MB, the viewer should load everywhere, but above this, you _could_ encounter problems in certain browsers.
+
+On the other hand, the ZIP Package is smaller, loads faster and is guaranteed to load everywhere. But it is somewhat less convenient since you cannot simply double-click on the `.html` file to open it using the `file://` protocol. It will only load over `http://`, so you will need to run a local web server (e.g. Node's [`serve`](https://www.npmjs.com/package/serve) or Python's [`SimpleHTTPServer`](https://docs.python.org/2/library/simplehttpserver.html)).
+
+Beyond the `Export Type`, you can also configure:
+
+* `SH Bands` - The number of Spherical Harmonic Bands that are exported. Think carefully about your choice here since Spherical Harmonics can drastically increase the size of your exported splat data.
+* `Start Position` - The initial camera pose when the viewer starts.
+* `Background` - The background color used by the viewer.
+* `Field of View` - The field of view used by the viewer camera.
 
 #### Customizing the HTML Viewer
 
@@ -25,7 +48,7 @@ The HTML Viewer is built on [PlayCanvas Web Components](https://github.com/playc
 Once exported, you can host the HTML Viewer file somewhere to make it accessible. One easy option is to use GitHub Pages.
 
 1. Create a new repository on [GitHub](https://github.com).
-2. Add the exported HTML file.
+2. Add the exported HTML file (and the `.compressed.ply` file if you exported the viewer as a ZIP package).
 3. Visit your repository's `Settings` page. Select `Pages` on the left. Ensure `Source` is set to `Deploy from a branch` and set `Branch` to `main` and hit `Save`.
 5. It will take a few moments for your viewer to be published. The URL will be in the form:
 
