@@ -23,5 +23,4 @@ Below you can get more information on the various features of SuperSplat.
 - [Camera Controls](Camera-Controls)
 - [Inspecting Splat Data](Inspecting-Splat-Data)
 - [Animation Preview](Animation-Preview)
-- [Local Development](Local-Development)
 
