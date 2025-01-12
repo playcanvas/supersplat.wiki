@@ -1,6 +1,6 @@
 ## Selecting and Deleting Splats
 
-Cropping splats or deleting unwanted Gaussians is a key function of SuperSplat. To help with this, there are 3 selection tools available:
+Cropping splats or deleting unwanted Gaussians is a key function of SuperSplat. To help with this, there are 5 selection tools available:
 
 * **Picker Select**: Click to select, or click + drag to rect select.
 * **Lasso Select**: Click and drag to draw an arbitrary shape. Splats within the shape's outline will be selected.
