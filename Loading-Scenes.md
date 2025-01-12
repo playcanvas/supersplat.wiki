@@ -8,6 +8,6 @@ There are three ways that you can load a gaussian splat file:
 2. Select the `Scene` > `Open` menu item and select one or more .ply files from your file system.
 3. Use the `load` query parameter. This is in the form: `https://playcanvas.com/supersplat/editor?load=<PLY_URL>`. An example would be:
 
-    https://playcanvas.com/supersplat/editor?load=https://raw.githubusercontent.com/willeastcott/assets/main/dragon.compressed.ply
+    https://playcanvas.com/supersplat/editor?load=https://raw.githubusercontent.com/willeastcott/assets/main/biker.ply
 
     This is a useful mechanism for sharing splats with other people (say on social platforms like X and LinkedIn).
