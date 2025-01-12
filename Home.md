@@ -16,7 +16,7 @@ You can also install SuperSplat as a PWA (Progressive Web App). This will make S
 
 Below you can get more information on the various features of SuperSplat.
 
-- [Loading and Importing Scenes](Loading-and-Exporting-Scenes)
+- [Loading and Importing Scenes](Loading-and-Importing-Scenes)
 - [Saving and Exporting Scenes](Saving-and-Exporting-Scenes)
 - [Editing Scenes](Editing-Scenes)
 - [View Settings](View-Settings)
