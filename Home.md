@@ -19,6 +19,7 @@ Below you can get more information on the various features of SuperSplat.
 - [Saving and Loading your Projects](Saving-and-Loading-your-Projects)
 - [Importing 3DGS Scenes into your Projects](Importing-3DGS-Scenes-into-your-Projects)
 - [Exporting 3DGS Scenes from your Projects](Exporting-3DGS-Scenes-from-your-Projects)
+- [Publishing your Splats to the Web](Publishing-your-Splats-to-the-Web)
 - [Editing Scenes](Editing-Scenes)
 - [View Settings](View-Settings)
 - [Camera Controls](Camera-Controls)
