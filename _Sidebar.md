@@ -1,4 +1,5 @@
 - [Home](https://github.com/playcanvas/supersplat/wiki)
+  - [Saving and Loading your Projects](https://github.com/playcanvas/supersplat/wiki/Saving-and-Loading-your-Projects)
   - [Loading and Importing Scenes](https://github.com/playcanvas/supersplat/wiki/Loading-and-Importing-Scenes)
   - [Saving and Exporting Scenes](https://github.com/playcanvas/supersplat/wiki/Saving-and-Exporting-Scenes)
   - [Editing Scenes](https://github.com/playcanvas/supersplat/wiki/Editing-Scenes)
