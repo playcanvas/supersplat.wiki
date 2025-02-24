@@ -1,5 +1,3 @@
-# SuperSplat Project Files (.ssproj)
-
 SuperSplat supports the `.ssproj` file format, allowing you to save and reload your work, preserving all settings and animations. This format provides an efficient way to manage projects, share work, and continue editing at a later time.
 
 ## Features of .ssproj Files
