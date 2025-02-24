@@ -2,7 +2,7 @@ SuperSplat supports the `.ssproj` file format, allowing you to save and reload y
 
 ## Features of .ssproj Files
 
-* Full Project Save: Stores all relevant project data, including splat parameters, camera positions, and annotations.
+* Full Project Save: Stores all relevant project data, including app settings, timeline settings and more.
 * Easy Reloading: Load a saved project file to restore the exact state of your work.
 * Portability: Share .ssproj files with others to collaborate on projects.
 
