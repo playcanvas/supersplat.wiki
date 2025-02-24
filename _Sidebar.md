@@ -2,6 +2,7 @@
   - [Saving and Loading your Projects](https://github.com/playcanvas/supersplat/wiki/Saving-and-Loading-your-Projects)
   - [Importing 3DGS Scenes into your Projects](https://github.com/playcanvas/supersplat/wiki/Importing-3DGS-Scenes-into-your-Projects)
   - [Exporting 3DGS Scenes from your Projects](https://github.com/playcanvas/supersplat/wiki/Exporting-3DGS-Scenes-from-your-Projects)
+  - [Publishing your Splats to the Web](https://github.com/playcanvas/supersplat/wiki/Publishing-your-Splats-to-the-Web)
   - [Editing Scenes](https://github.com/playcanvas/supersplat/wiki/Editing-Scenes)
   - [View Settings](https://github.com/playcanvas/supersplat/wiki/View-Settings)
   - [Camera Controls](https://github.com/playcanvas/supersplat/wiki/Camera-Controls)
