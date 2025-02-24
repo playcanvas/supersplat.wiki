@@ -1,8 +1,10 @@
-To save the currently loaded scene, select the `Scene` > `Save` or `Save As` menu items. This will save a `.ply` file to your file system.
+To export the currently loaded scene, open the `Scene` > `Export` submenu. You can export to the following formats:
 
-SuperSplat can also export to three additional formats via the `Scene` > `Export` sub-menu:
+### PLY (`.ply`)
 
-### Compressed Ply (`.compressed.ply`)
+The most common interchange format for 3D Gaussian Splat scenes. Very widely supported but very heavyweight.
+
+### Compressed PLY (`.compressed.ply`)
 
 A lightweight, compressed format that is far smaller than the equivalent uncompressed .ply file. It quantizes splat data and drops spherical harmonics from the output file. See [this article](https://blog.playcanvas.com/compressing-gaussian-splats/) for more details on the format. It can be loaded by [PlayCanvas](https://playcanvas.com) and BabylonJS.
 
