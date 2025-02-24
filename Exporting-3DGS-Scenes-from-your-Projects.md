@@ -12,7 +12,7 @@ A lightweight, compressed format that is far smaller than the equivalent uncompr
 
 Another compressed format, although not as efficient as the compressed PLY format.
 
-### HTML Viewer (`.html`)
+### HTML Viewer (`.html`/`.zip`)
 
 The HTML Viewer is a quick and easy way to publish your splats and share them with others. It runs in any web browser with easy to use camera controls. It even supports AR and VR visualization for devices that support WebXR.
 
