@@ -10,7 +10,7 @@ A lightweight, compressed format that is far smaller than the equivalent uncompr
 
 ### Splat File (`.splat`)
 
-Another compressed format, although not as efficient as the compressed ply format.
+Another compressed format, although not as efficient as the compressed PLY format.
 
 ### HTML Viewer (`.html`)
 
