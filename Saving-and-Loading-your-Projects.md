@@ -26,7 +26,7 @@ To load a previously saved `.ssproj` file:
 
 ## File Structure
 
-The .ssproj format is actually a ZIP archive containing:
+The `.ssproj` format is actually a ZIP archive containing:
 
 * A JSON-based file that stores project-specific metadata, such as app settings and timeline settings.
 * One or more uncompressed `.ply` files (these are listed in the `Scenes` panel on load).
