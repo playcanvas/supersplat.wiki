@@ -37,4 +37,4 @@ The `.ssproj` format is actually a ZIP archive containing:
 * Use Versioning: When working on major changes, save multiple versions of your project to avoid accidental overwrites.
 * Backup Your Files: Store backups of important .ssproj files in a cloud storage service or external drive.
 
-By utilizing the .ssproj format, SuperSplat users can efficiently manage and share their projects, enhancing workflow and collaboration.
+By utilizing the `.ssproj` format, SuperSplat users can efficiently manage and share their projects, enhancing workflow and collaboration.
