@@ -1,11 +1,11 @@
-SuperSplat supports loading gaussian splat scenes in `.ply`, `.compressed.ply` and `.splat` format.
+SuperSplat supports the importing of Gaussian Splat scenes in `.ply`, `.compressed.ply` and `.splat` format.
 
-Note that only `.ply` files containing 3D Gaussian Splat data can be loaded. If you attempt to load any other type of data from a `.ply` file, it will fail.
+Note that only `.ply` files that contain 3D Gaussian Splat data can be imported. If you attempt to load any other type of data from a `.ply` file, it will fail.
 
-There are four ways that you can load a gaussian splat file:
+There are four ways that you can load a Gaussian Splat file:
 
 1. Drag and drop one or more `.ply` files from your file system into SuperSplat's client area.
-2. Select the `Scene` > `Open` menu item and select one or more .ply files from your file system.
+2. Select the `File` > `Import` menu item and select one or more `.ply` files from your file system.
 3. If you have installed SuperSplat as a PWA, you can simply double-click a `.ply` file in File Explorer (Windows) or Finder (macOS).
 4. Use the `load` query parameter. This is in the form: `https://playcanvas.com/supersplat/editor?load=<PLY_URL>`. An example would be:
 
