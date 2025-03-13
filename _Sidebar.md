@@ -8,3 +8,4 @@
   - [Camera Controls](https://github.com/playcanvas/supersplat/wiki/Camera-Controls)
   - [Inspecting Splat Data](https://github.com/playcanvas/supersplat/wiki/Inspecting-Splat-Data)
   - [Animation Preview](https://github.com/playcanvas/supersplat/wiki/Animation-Preview)
+  - [Rendering Video](https://github.com/playcanvas/supersplat/wiki/Rendering-Video)
