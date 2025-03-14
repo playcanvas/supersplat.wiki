@@ -7,6 +7,6 @@
   - [View Settings](https://github.com/playcanvas/supersplat/wiki/View-Settings)
   - [Camera Controls](https://github.com/playcanvas/supersplat/wiki/Camera-Controls)
   - [Inspecting Splat Data](https://github.com/playcanvas/supersplat/wiki/Inspecting-Splat-Data)
-  - [Animation Preview](https://github.com/playcanvas/supersplat/wiki/Animation-Preview)
+  - [Animation Timeline](https://github.com/playcanvas/supersplat/wiki/Animation-Timeline)
   - [Rendering Video](https://github.com/playcanvas/supersplat/wiki/Rendering-Video)
   - [Publishing your Splats to the Web](https://github.com/playcanvas/supersplat/wiki/Publishing-your-Splats-to-the-Web)
