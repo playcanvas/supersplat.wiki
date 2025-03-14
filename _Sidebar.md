@@ -1,4 +1,5 @@
 - [Home](https://github.com/playcanvas/supersplat/wiki)
+  - [SuperSplat Editor Interface](https://github.com/playcanvas/supersplat/wiki/SuperSplat-Editor-Interface)
   - [Saving and Loading your Projects](https://github.com/playcanvas/supersplat/wiki/Saving-and-Loading-your-Projects)
   - [Importing 3DGS Scenes into your Projects](https://github.com/playcanvas/supersplat/wiki/Importing-3DGS-Scenes-into-your-Projects)
   - [Exporting 3DGS Scenes from your Projects](https://github.com/playcanvas/supersplat/wiki/Exporting-3DGS-Scenes-from-your-Projects)
