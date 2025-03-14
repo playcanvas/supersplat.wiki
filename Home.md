@@ -16,6 +16,7 @@ You can also install SuperSplat as a PWA (Progressive Web App). This will make S
 
 Below you can get more information on the various features of SuperSplat.
 
+- [SuperSplat Editor Interface](SuperSplat-Editor-Interface)
 - [Saving and Loading your Projects](Saving-and-Loading-your-Projects)
 - [Importing 3DGS Scenes into your Projects](Importing-3DGS-Scenes-into-your-Projects)
 - [Exporting 3DGS Scenes from your Projects](Exporting-3DGS-Scenes-from-your-Projects)
