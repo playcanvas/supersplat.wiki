@@ -24,6 +24,6 @@ Below you can get more information on the various features of SuperSplat.
 - [View Settings](View-Settings)
 - [Camera Controls](Camera-Controls)
 - [Inspecting Splat Data](Inspecting-Splat-Data)
-- [Animation Preview](Animation-Preview)
+- [Animation Timeline](Animation-Timeline)
 - [Rendering Video](Rendering-Video)
 - [Publishing your Splats to the Web](Publishing-your-Splats-to-the-Web)
